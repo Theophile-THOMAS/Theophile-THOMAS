@@ -15,3 +15,7 @@ Reproduction de deux études RNA-seq publiées, avec des workflows Snakemake con
 - *T. gondii*, cerveau de souris (Hu et al. 2020) : j'ai ajouté l'analyse DESeq2 et la Fig. 2B (Venn à 4 ensembles), et fait tourner le génome complet sur une VM IFB. On retrouve les chiffres de l'article à 1–2 % près.
 - *S. aureus* persisters (Peyrusson et al. 2020) : PCA, volcano plot, et deux gènes clés (serS, thrS) que l'article ne nommait pas.
 
+## Publication
+
+Blight O., **Thomas T.**, Jourdan H., Bichaton J.-Y., Colindre L., Galkowski C. (2024). [Detection and early impacts of France's first established population of the little fire ant, *Wasmannia auropunctata*](https://doi.org/10.1007/s10530-023-03218-w). *Biological Invasions*, 26(3), 627–631.
+J'ai découvert cette population, la première établie en France pour cette fourmi invasive ; l'article décrit sa détection et ses premiers effets sur les fourmis locales.
