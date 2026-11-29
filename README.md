@@ -1,16 +1,17 @@
-## Hi there 👋
+# Théophile Thomas
 
-<!--
-**Theophile-THOMAS/Theophile-THOMAS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Élève ingénieur en M2, spécialisé en machine learning, deep learning et bioinformatique.
+Double diplôme **IODAA** (AgroParisTech) et **BIBS-IA** (Université Paris-Saclay).
 
-Here are some ideas to get you started:
+## Projets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Projet fil rouge : phénotype tumoral au scanner](https://github.com/melina64160/Projet_analyse_scanner)** · sujet proposé par Gustave Roussy · en cours (nov. 2026 – fév. 2027)
+Prédire l'évolution des métastases de mélanome entre deux scanners à partir de leurs caractéristiques d'image (radiomique), sur 300 patients et 7 182 lésions segmentées (jeu Longitudinal-CT).
+- Démarche : radiomique (PyRadiomics, auto-encodeur 3D), modèles de complexité croissante (ML classique, MLP, Transformer), explicabilité (SHAP).
+- Ma contribution à ce stade (fin novembre) : le notebook d'exploration (inventaire des données, lecture des NIfTI, résolution et unités Hounsfield, visualisation des lésions en trois plans).
+
+**[Repro-hack](https://github.com/tristanlrt/repro_hack)** · projet de groupe (4 personnes)
+Reproduction de deux études RNA-seq publiées, avec des workflows Snakemake conteneurisés.
+- *T. gondii*, cerveau de souris (Hu et al. 2020) : j'ai ajouté l'analyse DESeq2 et la Fig. 2B (Venn à 4 ensembles), et fait tourner le génome complet sur une VM IFB. On retrouve les chiffres de l'article à 1–2 % près.
+- *S. aureus* persisters (Peyrusson et al. 2020) : PCA, volcano plot, et deux gènes clés (serS, thrS) que l'article ne nommait pas.
+
