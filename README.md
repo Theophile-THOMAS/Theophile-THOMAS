@@ -18,4 +18,4 @@ Reproduction de deux études RNA-seq publiées, avec des workflows Snakemake con
 ## Publication
 
 Blight O., **Thomas T.**, Jourdan H., Bichaton J.-Y., Colindre L., Galkowski C. (2024). [Detection and early impacts of France's first established population of the little fire ant, *Wasmannia auropunctata*](https://doi.org/10.1007/s10530-023-03218-w). *Biological Invasions*, 26(3), 627–631.
-J'ai découvert cette population, la première établie en France pour cette fourmi invasive ; l'article décrit sa détection et ses premiers effets sur les fourmis locales.
+J'ai découvert cette population, la première détectée en France métropolitaine pour cette fourmi invasive ; l'article décrit sa détection et ses premiers effets sur les fourmis locales.
